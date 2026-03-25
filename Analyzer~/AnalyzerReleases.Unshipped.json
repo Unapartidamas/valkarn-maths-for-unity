@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {
+      "ruleId": "VM001",
+      "ruleVersion": "1.0.0",
+      "releaseVersion": "1.0.0"
+    }
+  ]
+}

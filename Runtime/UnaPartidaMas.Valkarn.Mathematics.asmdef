@@ -1,0 +1,14 @@
+{
+  "name": "UnaPartidaMas.Valkarn.Mathematics",
+  "rootNamespace": "UnaPartidaMas.Valkarn.Mathematics",
+  "references": ["Unity.Burst", "Unity.Mathematics"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

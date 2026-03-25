@@ -1,0 +1,26 @@
+{
+  "name": "com.unapartidamas.valkarn.mathematics",
+  "version": "1.0.0",
+  "displayName": "Valkarn Mathematics",
+  "description": "Cross-platform deterministic fixed-point math for Unity. Complements Unity.Mathematics with Q16.16 (fp) and Q31.32 (fp64) types whose arithmetic produces bit-identical results on x64, ARM64, and WebGL/WASM. Drop-in for simulation layers that require lockstep determinism.",
+  "unity": "2023.1",
+  "keywords": [
+    "math",
+    "fixed-point",
+    "deterministic",
+    "lockstep",
+    "networking",
+    "simulation",
+    "burst"
+  ],
+  "author": {
+    "name": "UnaPartidaMas (Valkarn)",
+    "email": "info@unapartidamas.com",
+    "url": "https://unapartidamas.com"
+  },
+  "dependencies": {
+    "com.unity.burst": "1.8.0",
+    "com.unity.mathematics": "1.2.6"
+  },
+  "type": "library"
+}

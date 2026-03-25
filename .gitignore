@@ -1,0 +1,18 @@
+# Build artifacts
+Analyzer~/obj/
+Analyzer~/bin/
+
+# Unity auto-generated
+Library/
+Temp/
+Logs/
+UserSettings/
+# Unity generates .csproj/.sln at project root — exclude those but keep Analyzer~/ValkarnMathematicsAnalyzer.csproj
+/*.csproj
+/*.sln
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
